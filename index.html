@@ -3,139 +3,331 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="styles.css"> <!-- Reemplaza "styles.css" con la ruta a tu archivo CSS -->
+    <title>Juan Hernandez — Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header class="top-bar">
-        <nav>
-            <ul>
-                <li><a href="#inicio">Home</a></li>
-                <li><a href="#about">About Me</a></li>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo">Juan.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experiencia">Experience</a></li>
                 <li><a href="#proyectos">Projects</a></li>
                 <li><a href="#contacto">Contact</a></li>
             </ul>
-        </nav>
-       <a href="Juan.pdf" class="descargar" download>Download CV</a>
 
-    </header>
+        </div>
+    </nav>
 
-    <header>
-        <div class="video-container" id="Home">
-            <video src="video.mp4" autoplay loop muted></video>
+    <header class="hero" id="inicio">
+        <div class="video-bg">
+            <video src="newproject/Dashboard_Short.mp4" autoplay loop muted playsinline></video>
+            <div class="video-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Senior Software Developer</p>
+            <h1 class="hero-title">Juan Hernandez.</h1>
+            <p class="hero-tagline">VR · AR · Games · Web · Blockchain · AI</p>
+            <a href="#experiencia" class="hero-cta">Explore my work</a>
         </div>
     </header>
 
-    <h1>Welcome.</h1>
-
-    <section class="about" id="about">
-        <h2>About Me</h2>
-        <p>Hi, my name is Juan, and I am a software developer with 2 years of experience in Unity, both in 2D and 3D, as well as proficiency in C#. I have been actively involved in various personal projects, including game jams and indie game development for platforms like itch.io. I have even published a game in early access on Steam, which I worked on during my free time.
-            Currently, I am also in the process of working on AR projects to improve in this area.
-        </p>
-
-            <p>Furthermore, I have a strong background in JavaScript, encompassing both back-end technologies like Node.js and Express, as well as front-end development using React. In addition to my web development skills, I also possess experience in mobile app development using React Native and Expo.</p>
-            
-            <p> My primary goal is to join a dynamic work team where I can apply my knowledge and skills to contribute effectively while continuously improving as a developer.</p>
-    </section>
-<h2>Personal Work</h2>
-    <section class="proyectos-personales" id="proyectos">
-            <!-- Tarjetas de proyectos personales -->
-            <div class="proyecto">
-                <a href="https://store.steampowered.com/app/2315460/Nightsteel_Survivors/">
-                    <div class="tarjeta">
-                        <img src="proyecto1.png" alt="Nightsteel Survival">
-                        <p>This is my first Steam game; it's already in early access, and in my free time, I love to improve it and add new features.</p>
-                    </div>
-                    <div class="descripcion-proyecto">
-                        <p>Nightsteel Survivors</p>
-                    </div>
-                </a>
+    <main>
+        <section class="section specialties" id="specialties">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01</span>
+                    <h2 class="section-title">What I Do</h2>
+                </div>
+                <div class="specialties-grid">
+                    <article class="specialty-card">
+                        <div class="specialty-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                        </div>
+                        <h3>Virtual Reality</h3>
+                        <p>Immersive VR experiences and applications using Unity and cutting-edge frameworks.</p>
+                    </article>
+                    <article class="specialty-card">
+                        <div class="specialty-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="M5 3v4"/><path d="M9 5H5"/><path d="M19 15v4"/><path d="M15 19h4"/></svg>
+                        </div>
+                        <h3>Augmented Reality</h3>
+                        <p>AR solutions that blend digital content with the real world through mobile and headsets.</p>
+                    </article>
+                    <article class="specialty-card">
+                        <div class="specialty-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h4M6 15h4"/><rect width="20" height="12" x="2" y="6" rx="2"/><path d="M12 6v12"/><path d="M18 9v6"/><path d="M18 11h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2"/></svg>
+                        </div>
+                        <h3>Game Development</h3>
+                        <p>Interactive games from concept to release — Unity 2D/3D, C#, Steam and itch.io publishing.</p>
+                    </article>
+                    <article class="specialty-card">
+                        <div class="specialty-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                        </div>
+                        <h3>Web & Apps</h3>
+                        <p>Full-stack web platforms and mobile apps with React, Node.js, React Native and AI integration.</p>
+                    </article>
+                </div>
+                <div class="specialty-cta">
+                    <a href="https://goatstudios.dev/" target="_blank" rel="noopener noreferrer" class="specialty-link">
+                        <span class="specialty-link-label">VR · AR · Games Portfolio</span>
+                        <span class="specialty-link-url">goatstudios.dev →</span>
+                    </a>
+                </div>
             </div>
+        </section>
 
-            <div class="proyecto">
-                <a href="https://offsetdev.itch.io/iceman-adventure">
-                    <div class="tarjeta">
-                        <img src="proyecto2.png" alt="WANNAJAM2023">
-                        <p>This is a 'GameJam' game made in 5 days. It is a 2D platformer game where you control a charming ice cube character.</p>
+        <section class="section about" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                <div class="about-content">
+                    <p class="about-lead">Hi, my name is Juan, and I am a software developer with +5 years of experience building digital products.</p>
+                    <div class="about-details">
+                        <p>My current focus is on web development, application development, AI integration, VR, LMS platforms, management systems, and blockchain solutions. I enjoy transforming complex requirements into clean, scalable software.</p>
+                        <p>I also have solid experience in Unity (2D and 3D) with C#, and a background in full-stack JavaScript — from back-end with Node.js and Express to front-end with React, as well as mobile development using React Native and Expo.</p>
+                        <p>I am always looking for new challenges where I can apply my skills, learn fast, and deliver real value.</p>
                     </div>
-                    <div class="descripcion-proyecto">
-                        <p>Iceman-Adventure</p>
-                    </div>
-                </a>
+                </div>
             </div>
+        </section>
 
-            <div class="proyecto">
-                <a href="https://github.com/JuanNisperuza/ARFoundation">
-                    <div class="tarjeta">
-                        <img src="Proyecto3.jpg" alt="ARFoundation">
-                        <p>This is my first AR project, using ARFoundation and point cloud data to detect surfaces and place 3D furniture models in real space.</p>
-                    </div>
-                    <div class="descripcion-proyecto">
-                        <p>ARFoundation</p>
-                    </div>
-                </a>
+        <section class="section experience" id="experiencia">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                </div>
+                
+                <div class="experience-list">
+                    <!-- Tokinm — Plataforma blockchain -->
+                    <article class="experience-card featured">
+                        <div class="experience-image slideshow">
+                            <img src="newproject/tokinm.jpg" alt="Tokinm Platform" class="slide active">
+                            <img src="newproject/tokimn2.jpg" alt="Tokinm Dashboard" class="slide">
+                        </div>
+                        <div class="experience-content">
+                            <div class="experience-meta">
+                                <span class="experience-company">Tokinm</span>
+                                <span class="experience-date">2025</span>
+                            </div>
+                            <h3 class="experience-title">Full-Stack Developer & Blockchain Architect</h3>
+                            <p class="experience-desc">Designed and built Tokinm from scratch — a blockchain-powered investment platform handling tokenized assets, real-time dashboards, and secure smart-contract integrations. Full responsibility for architecture, front-end, back-end, and Web3 connectivity.</p>
+                            <div class="experience-tags">
+                                <span class="tag">Blockchain</span>
+                                <span class="tag">Smart Contracts</span>
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Web3</span>
+                                <span class="tag">Investment Platform</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Qwestar — App de creación de contenido con IA -->
+                    <article class="experience-card">
+                        <div class="experience-image slideshow">
+                            <img src="newproject/qwestar%20(1).png" alt="Qwestar App" class="slide active">
+                            <img src="newproject/qwestar%20(2).png" alt="Qwestar Content Creation" class="slide">
+                        </div>
+                        <div class="experience-content">
+                            <div class="experience-meta">
+                                <span class="experience-company">Qwestar</span>
+                                <span class="experience-date">2024</span>
+                            </div>
+                            <h3 class="experience-title">AI Content Creation Platform</h3>
+                            <p class="experience-desc">Built Qwestar, an AI-powered content creation app that helps users generate, edit and publish multimedia content effortlessly. Integrated generative AI models for text, image and video workflows.</p>
+                            <div class="experience-tags">
+                                <span class="tag">Artificial Intelligence</span>
+                                <span class="tag">Generative AI</span>
+                                <span class="tag">React Native</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Content Platform</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Gobernación del Quindío — Plataforma de emprendedores -->
+                    <article class="experience-card">
+                        <div class="experience-image">
+                            <img src="newproject/quindio.png" alt="Gobernación del Quindío Platform">
+                        </div>
+                        <div class="experience-content">
+                            <div class="experience-meta">
+                                <span class="experience-company">Gobernación del Quindío</span>
+                                <span class="experience-date">2025</span>
+                            </div>
+                            <h3 class="experience-title">Full-Stack Developer</h3>
+                            <p class="experience-desc">Developed a complete web platform for the Governor's Office of Quindío enabling entrepreneurs to register, manage their profiles, and access government programs. Built a comprehensive admin dashboard for officials to track applications, manage approvals, and generate real-time reports.</p>
+                            <div class="experience-tags">
+                                <span class="tag">Web Platform</span>
+                                <span class="tag">Dashboard</span>
+                                <span class="tag">Full-Stack</span>
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Government</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3DVES -->
+                    <article class="experience-card">
+                        <div class="experience-image slideshow">
+                            <video src="newproject/Dashboard_Short.mp4" autoplay loop muted playsinline class="slide active"></video>
+                            <img src="newproject/3dves%20big.png" alt="3DVES Platform" class="slide">
+                        </div>
+                        <div class="experience-content">
+                            <div class="experience-meta">
+                                <span class="experience-company">3DVES</span>
+                                <span class="experience-date">2022 — 2024</span>
+                            </div>
+                            <h3 class="experience-title">Unity 3D Developer</h3>
+                            <p class="experience-desc">I worked for nearly two years at 3dves, where I gained a strong foundation in Unity 3D development, vector-based mesh generation, user interface design, WebGL, and 3D modeling.</p>
+                            <div class="experience-tags">
+                                <span class="tag">Unity 3D</span>
+                                <span class="tag">C#</span>
+                                <span class="tag">WebGL</span>
+                                <span class="tag">3D Modeling</span>
+                                <span class="tag">UI/UX</span>
+                            </div>
+                            <a href="https://www.3dves.com/index.php/en/" target="_blank" rel="noopener noreferrer" class="experience-link">
+                                View company <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Placeholder -->
+                    <article class="experience-card placeholder">
+                        <div class="experience-content">
+                            <div class="experience-meta">
+                                <span class="experience-company">Your Company</span>
+                                <span class="experience-date">Open</span>
+                            </div>
+                            <h3 class="experience-title">Open to New Opportunities</h3>
+                            <p class="experience-desc">Currently looking for new professional challenges where I can contribute my expertise in Unity, full-stack web development, and AR/VR technologies.</p>
+                            <div class="experience-tags">
+                                <span class="tag">Web Development</span>
+                                <span class="tag">React / Node.js</span>
+                                <span class="tag">AI & LMS</span>
+                                <span class="tag">AR / VR</span>
+                                <span class="tag">Blockchain</span>
+                            </div>
+                            <a href="#contacto" class="experience-link">
+                                Let's talk <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
             </div>
-            <div class="proyecto">
-                <a href="https://offsetdev.itch.io">
-                    <div class="tarjeta">
-                        <img src="proyecto4.png" alt="Fighting Game">
-                        <p>This is a personal project in early development and is planned to be launched for free on itch.io.</p>
-                    </div>
-                    <div class="descripcion-proyecto">
-                        <p>Fighting Game</p>
-                    </div>
-                </a>
+        </section>
+
+        <section class="section projects" id="proyectos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">04</span>
+                    <h2 class="section-title">Personal Work</h2>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <a href="https://store.steampowered.com/app/3537410/The_Dinner/" target="_blank" rel="noopener noreferrer">
+                            <div class="project-image gallery">
+                                <img src="newproject/the%20dinner.png" alt="The Dinner Game">
+                                <img src="newproject/teh%20dinner.png" alt="The Dinner Screenshot">
+                            </div>
+                            <div class="project-info">
+                                <h3>The Dinner</h3>
+                                <p>A psychological horror game released on Steam in 2025. Atmospheric tension, immersive storytelling, and carefully crafted dread.</p>
+                                <div class="project-tags">
+                                    <span class="tag-small">Unity</span>
+                                    <span class="tag-small">C#</span>
+                                    <span class="tag-small">Steam</span>
+                                    <span class="tag-small">Horror</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <a href="https://store.steampowered.com/app/4806170/Its_Not_a_Bomb/" target="_blank" rel="noopener noreferrer">
+                            <div class="project-image gallery">
+                                <img src="newproject/bomb.png" alt="It's Not a Bomb Game">
+                                <img src="newproject/bomb2.png" alt="It's Not a Bomb Screenshot">
+                            </div>
+                            <div class="project-info">
+                                <h3>It's Not a Bomb</h3>
+                                <p>Online cooperative game released on Steam in 2026. Team-based chaos, quick thinking, and explosive fun with friends.</p>
+                                <div class="project-tags">
+                                    <span class="tag-small">Unity</span>
+                                    <span class="tag-small">C#</span>
+                                    <span class="tag-small">Steam</span>
+                                    <span class="tag-small">Online Co-op</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <a href="https://store.steampowered.com/app/2315460/Nightsteel_Survivors/" target="_blank" rel="noopener noreferrer">
+                            <div class="project-image">
+                                <img src="proyecto1.png" alt="Nightsteel Survivors">
+                            </div>
+                            <div class="project-info">
+                                <h3>Nightsteel Survivors</h3>
+                                <p>My first Steam game in early access. I love to improve it and add new features in my free time.</p>
+                                <div class="project-tags">
+                                    <span class="tag-small">Unity</span>
+                                    <span class="tag-small">C#</span>
+                                    <span class="tag-small">Steam</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <a href="https://github.com/JuanNisperuza/ARFoundation" target="_blank" rel="noopener noreferrer">
+                            <div class="project-image">
+                                <img src="Proyecto3.jpg" alt="AR Foundation">
+                            </div>
+                            <div class="project-info">
+                                <h3>AR Foundation</h3>
+                                <p>My first AR project using ARFoundation and point cloud data to detect surfaces and place 3D furniture models.</p>
+                                <div class="project-tags">
+                                    <span class="tag-small">Unity</span>
+                                    <span class="tag-small">AR Foundation</span>
+                                    <span class="tag-small">C#</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+                </div>
             </div>
-            <div class="proyecto">
-                <a href="https://platzi.com/p/JuanNisperuza/">
-                    <div class="tarjeta">
-                        <img src="proyecto5.png" alt="Platzi">
-                        <p>This was an platzi Game Development course.</p>
+        </section>
+
+        <section class="section contact" id="contacto">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">05</span>
+                    <h2 class="section-title">Contact</h2>
+                </div>
+                <div class="contact-content">
+                    <p class="contact-lead">Feel free to reach out. I am always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                    <a href="mailto:juanhernandeznz@gmail.com" class="contact-email">juanhernandeznz@gmail.com</a>
+                    <div class="contact-social">
+                        <a href="https://www.linkedin.com/in/juan-hernandez-611095217/" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
                     </div>
-                    <div class="descripcion-proyecto">
-                        <p>Platzi Course</p>
-                    </div>
-                </a>
+                </div>
             </div>
+        </section>
+    </main>
 
-
-            <!-- Más tarjetas de proyectos personales -->
-    </section>
-<h2>Professional Projects</h2>
-    <section class="proyectos-laborales">
-        
-
-            <!-- Tarjetas de proyectos laborales -->
-            <div class="proyecto">
-                <a href="https://www.3dves.com/index.php/en/">
-                    <div class="tarjeta">
-                        <img src="proyectoP1.png" alt="3DVES">
-                        <p>
-                            I worked for nearly two years at 3dves, where I gained a strong foundation in Unity 3D development. During my time there, I also worked on vector-based mesh generation, user interface design, WebGL, and 3D modeling.</p>
-                    </div>
-                    <div class="descripcion-proyecto">
-                        <p>3DVES.</p>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Más tarjetas de proyectos laborales -->
-
-    </section>
-
-    <section class="contacto" id="contacto">
-        <h2>Contact</h2>
-        <p>Feel free to contact me!</p>
-        <p>Email: <a href="mailto:juanhernandeznz@gmail.com">juanhernandeznz@gmail.com</a></p>
-        <p>Follow me on social media:</p>
-        <ul class="redes-sociales">
-            <li><a href="https://www.linkedin.com/in/juan-hernandez-611095217/" target="_blank">LinkedIn</a></li>
-        </ul>
-    </section>
-
-    <footer>
-        <p>Derechos de autor © 2023 Juan Hernandez Nisperuza</p>
+    <footer class="footer">
+        <p> Juan Hernandez Nisperuza. All rights reserved.</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

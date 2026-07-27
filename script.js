@@ -1,30 +1,54 @@
-const proyectoSlider = document.querySelector('.proyecto-slider');
-const proyectos = document.querySelectorAll('.proyecto');
+/* Navbar scroll effect */
+const navbar = document.getElementById('navbar');
 
-let currentIndex = 0;
-
-function updateSlider() {
-    const translateX = currentIndex * -330; // Ancho de la tarjeta más margen
-    proyectoSlider.style.transform = `translateX(${translateX}px)`;
-}
-
-// Control de navegación del slider
-document.querySelector('.proyectos-personales .proyecto-slider').addEventListener('click', () => {
-    if (currentIndex < proyectos.length - 1) {
-        currentIndex++;
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
     } else {
-        currentIndex = 0;
+        navbar.classList.remove('scrolled');
     }
-    updateSlider();
 });
 
-document.querySelector('.proyectos-laborales .proyecto-slider').addEventListener('click', () => {
-    if (currentIndex < proyectos.length - 1) {
-        currentIndex++;
-    } else {
-        currentIndex = 0;
-    }
-    updateSlider();
+/* Intersection Observer for reveal animations */
+const observerOptions = {
+    root: null,
+    rootMargin: '0px',
+    threshold: 0.1
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+        }
+    });
+}, observerOptions);
+
+/* Observe elements */
+document.querySelectorAll('.section-header, .about-content, .experience-card, .project-card, .contact-content, .specialty-card').forEach(el => {
+    el.classList.add('reveal');
+    observer.observe(el);
 });
 
-updateSlider(); // Llama a esta función para inicializar el slider
+/* Slideshow auto-rotation */
+const slideshows = document.querySelectorAll('.experience-image.slideshow');
+
+slideshows.forEach(slideshow => {
+    const slides = slideshow.querySelectorAll('.slide');
+    let current = 0;
+    
+    setInterval(() => {
+        const currentSlide = slides[current];
+        currentSlide.classList.remove('active');
+        if (currentSlide.tagName === 'VIDEO') {
+            currentSlide.pause();
+        }
+        
+        current = (current + 1) % slides.length;
+        const nextSlide = slides[current];
+        nextSlide.classList.add('active');
+        if (nextSlide.tagName === 'VIDEO') {
+            nextSlide.play();
+        }
+    }, 4000);
+});
